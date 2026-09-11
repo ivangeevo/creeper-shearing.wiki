@@ -1,9 +1,5 @@
 # Custom Creeper Integration
 
-Creeper Shearing provides several ways for mods and datapacks to add support for custom creeper variants.
-
-## Neuterable Creepers
-
 Any creeper-like `EntityType` can be made shearable by adding it to the `neuterable_creepers` entity type tag.
 
 Create the following JSON file:
@@ -127,5 +123,3 @@ NeuteredDropsRegistry.registerDrop(
         new ItemStack(MyItems.INERT_CHARGE.get())
 );
 ```
-
-Once these three steps are complete, `mymod:my_custom_creeper` can be sheared, will use the registered neutered texture, and will drop the registered item when it dies.
